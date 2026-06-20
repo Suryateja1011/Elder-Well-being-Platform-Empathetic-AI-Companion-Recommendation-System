@@ -1,0 +1,62 @@
+# Package dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Local databases and locks
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+*.env
+secrets.json
+
+# Production builds
+dist/
+build/
+out/
+.next/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# OS files
+Thumbs.db
+EHthumbs.db
+Desktop.ini
+.DS_Store
